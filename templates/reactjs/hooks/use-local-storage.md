@@ -1,7 +1,7 @@
 ---
 title: useLocalStorage Hook
 description: Sync React state with localStorage for persistent data
-tech_tag: nextjs
+tech_tag: reactjs
 ide_target: all
 category: skill
 sort_order: 10

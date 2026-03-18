@@ -4,27 +4,30 @@ Production-ready guidelines for Next.js 14+ App Router applications.
 
 ## Overview
 
-This skill provides comprehensive best practices for building performant Next.js applications using:
+This skill provides **Next.js-specific** best practices. For general React patterns (hooks, composition, memoization), see `../react/`.
+
+Next.js-specific patterns covered:
 - **App Router** - File-based routing with layouts and nested routes
 - **Server Components** - Default server-side rendering
 - **Server Actions** - Type-safe mutations without API routes
 - **Advanced Caching** - Multiple caching strategies
-- **Performance Optimization** - Bundle size, async patterns, rendering
+- **next/dynamic** - Code splitting for Next.js
+- **API Routes** - Next.js server endpoints
 
 ## Categories
 
 ### 🔴 Critical Priority
-- **Async Optimization** - Eliminate waterfalls, parallel fetching
-- **Bundle Size** - Dynamic imports, tree shaking, code splitting
+- **Server Components** - Server/Client boundary optimization
+- **Data Fetching** - Parallel fetching in Server Components
+- **Bundle Size** - next/dynamic for code splitting
 
 ### 🟠 High Priority
-- **Server Performance** - Caching, parallel data, authentication
-- **Architecture** - Component composition, compound components
+- **Caching** - React.cache(), request deduplication
+- **API Routes** - Waterfall prevention in server endpoints
 
 ### 🟡 Medium Priority
-- **Client Optimization** - Request deduplication, event listeners
-- **Re-render Optimization** - Memoization, dependency management
-- **Rendering Performance** - Hydration, content visibility
+- **Client Boundaries** - Minimize client-side JavaScript
+- **Rendering** - Server vs Client Component patterns
 
 ## Quick Start
 
@@ -44,10 +47,18 @@ Each rule follows this structure:
 
 ## Example Rules
 
-- `async-parallel.md` - Parallel data fetching with Promise.all()
+- `async-parallel-fetching.md` - Parallel data fetching in Server Components
 - `bundle-dynamic-imports.md` - Code splitting with next/dynamic
 - `server-cache-react.md` - Request deduplication with React.cache()
-- `architecture-compound-components.md` - Flexible component APIs
+- `server-component-patterns.md` - Server vs Client Component patterns
+- `async-api-routes.md` - Waterfall prevention in API routes
+- `client-boundary-optimization.md` - Minimize client-side JavaScript
+
+## Related Templates
+
+- **`../react/`** - General React patterns (hooks, composition, memoization, async)
+- Use React templates for framework-agnostic patterns
+- Use Next.js templates for Next.js-specific features
 
 ## Contributing
 

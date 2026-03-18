@@ -100,11 +100,11 @@ rules/client-boundary-optimization.md
 ```
 
 ### Skills & Hooks
-Copy implementations for your project:
+These are React-shared patterns. See `../reactjs/` templates:
 ```
-skills/use-debounce-hook.md
-skills/api-client-utility.md
-hooks/use-local-storage.md
+../reactjs/skills/use-debounce-hook.md
+../reactjs/skills/api-client-utility.md
+../reactjs/hooks/use-local-storage.md
 ```
 
 ### Workflows

@@ -1,7 +1,7 @@
 ---
 title: Type-Safe API Client
 description: Utility for making type-safe API calls with error handling
-tech_tag: nextjs
+tech_tag: reactjs
 ide_target: all
 category: skill
 sort_order: 20

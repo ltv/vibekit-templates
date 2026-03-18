@@ -1,7 +1,7 @@
 ---
 title: useDebounce Hook
 description: Custom hook for debouncing values to reduce unnecessary re-renders
-tech_tag: nextjs
+tech_tag: reactjs
 ide_target: all
 category: skill
 sort_order: 10

@@ -1,0 +1,16 @@
+{
+  "name": "React Best Practices",
+  "description": "Production-ready patterns and best practices for React applications",
+  "version": "1.0.0",
+  "framework": "react",
+  "tags": ["react", "hooks", "performance", "composition", "async"],
+  "stats": {
+    "rules": 9,
+    "hooks": 1,
+    "skills": 2
+  },
+  "compatibility": {
+    "react": ">=18.0.0",
+    "frameworks": ["create-react-app", "vite", "nextjs", "remix"]
+  }
+}
