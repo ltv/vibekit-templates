@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "organization": "VibeKits",
+  "date": "March 2026",
+  "abstract": "Comprehensive Next.js 14+ App Router best practices covering Server Components, Server Actions, data fetching, caching, and performance optimization patterns.",
+  "references": [
+    "https://nextjs.org/docs",
+    "https://react.dev/reference/rsc/server-components",
+    "https://nextjs.org/docs/app/building-your-application/data-fetching/server-actions-and-mutations"
+  ],
+  "stats": {
+    "total_rules": 14,
+    "critical": 6,
+    "high": 4,
+    "medium": 4,
+    "low": 0
+  }
+}
